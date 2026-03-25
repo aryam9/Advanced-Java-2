@@ -1,0 +1,2 @@
+public class Advancedjava2 {
+}
